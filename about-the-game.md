@@ -1,4 +1,4 @@
-protect PANGAIA is a first-person survival horror game set in the abandoned Blackridge Hospital, where twisted experiments and forgotten memories haunt every corner. You play as a former nurse returning to uncover the truth behind the hospital’s dark past. After leaving Blackridge in 1920 due to growing suspicions about unethical practices, you vowed never to return. But something has drawn you back—a letter, a haunting dream, or the desperate need to confront the demons that have lingered in your mind for decades.
+urban decent is a first-person survival horror game set in the abandoned Blackridge Hospital, where twisted experiments and forgotten memories haunt every corner. You play as a former nurse returning to uncover the truth behind the hospital’s dark past. After leaving Blackridge in 1920 due to growing suspicions about unethical practices, you vowed never to return. But something has drawn you back—a letter, a haunting dream, or the desperate need to confront the demons that have lingered in your mind for decades.
 
 Gameplay Overview:
 
